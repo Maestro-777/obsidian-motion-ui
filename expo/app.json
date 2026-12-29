@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Untitled",
+    "name": "ARIA",
     "slug": "p6c89ef5f0f31485ba4636d9dc479ebec",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "dark",
     "scheme": "p6c89ef5f0f31485ba4636d9dc479ebec",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
@@ -28,6 +32,7 @@
     ],
     "android": {
       "package": "app.p6c89ef5f0f31485ba4636d9dc479ebec"
-    }
+    },
+    "backgroundColor": "#0b0c0e"
   }
 }

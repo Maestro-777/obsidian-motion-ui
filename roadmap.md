@@ -8,4 +8,4 @@ Decisions: keep current design; Android APK = the existing Expo app (not a websi
 - [ ] Full manual actions (create/edit/archive/delete, confirm/reject pending), backend rules, audit_events with source
 - [ ] APK build of the Expo app via GitHub Actions → Releases, in-app update prompt
 - [ ] EXE (Electron shell of the published site, electron-updater) via GitHub Actions → Releases — waits on signing answer and published URL
-- [ ] /dashboard link address in aria-telegram — waits on the user's answer
+- [ ] Change only the /dashboard link address in aria-telegram myself via the connected Supabase (user approved; touch nothing else in the bot) — waits on the Supabase connection

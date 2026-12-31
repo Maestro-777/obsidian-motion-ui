@@ -8,6 +8,7 @@ import { Icon } from "@/components/aria/Icon";
 import { Press } from "@/components/aria/Press";
 import { Line, ScreenTitle, Seat, SectionTitle, useScreenPad } from "@/components/aria/screen";
 import { Lamp, Signal } from "@/components/aria/Signal";
+import { UpdateCard } from "@/components/aria/UpdateCard";
 import { font, T } from "@/components/aria/T";
 import { useNow } from "@/components/native";
 import { TabActionFab } from "@/components/tab-action";
@@ -53,6 +54,7 @@ export default function Today() {
     <View className="flex-1 bg-background">
       <ScrollView contentInsetAdjustmentBehavior="automatic" contentContainerStyle={pad} showsVerticalScrollIndicator={false}>
         <ScreenTitle title="Сегодня" detail={longDate(now)} />
+        <UpdateCard />
 
         <Animated.View entering={enter(0)}>
           <Press label="Aria на связи. Открыть состояние агента" onPress={() => router.push("/agent")}>

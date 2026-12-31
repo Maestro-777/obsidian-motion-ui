@@ -1,0 +1,27 @@
+{
+  "name": "aria-desktop",
+  "productName": "ARIA",
+  "version": "1.0.0",
+  "description": "ARIA для Windows",
+  "author": "ARIA",
+  "private": true,
+  "main": "main.cjs",
+  "ariaSiteUrl": "",
+  "scripts": {
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "devDependencies": {
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "app.p6c89ef5f0f31485ba4636d9dc479ebec.desktop",
+    "files": ["main.cjs", "package.json"],
+    "directories": { "buildResources": "build", "output": "release" },
+    "win": { "target": "nsis", "artifactName": "ARIA-Setup-${version}.exe" },
+    "nsis": { "oneClick": true, "perMachine": false, "deleteAppDataOnUninstall": false }
+  }
+}
